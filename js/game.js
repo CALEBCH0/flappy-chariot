@@ -7,7 +7,7 @@ class Game {
         this.lastTime = 0;
         this.scrollX = 0;
         this.distance = 0;
-        this.debug = true; // Toggle for visual debugging
+        this.debug = false; // Toggle for visual debugging
 
         this.keys = {};
         this.setupEventListeners();
