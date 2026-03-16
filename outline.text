@@ -1,0 +1,202 @@
+Here is a clean project outline you can use for the assignment and also as your build plan.
+
+Project Title
+
+Phaethon: Fall of the Sun Chariot
+
+Project Format
+
+A short browser based interactive game hosted on GitHub Pages and playable on Windows, Mac, and Linux through any modern web browser.
+
+Format:
+HTML
+CSS
+JavaScript
+Canvas based gameplay
+
+Core Concept
+
+This project adapts the myth of Phaethon and Helios’s sun chariot into a short Flappy Bird style game. The player controls Phaethon as he attempts to guide the sun chariot across the sky. The game’s main mechanic reflects the myth’s central conflict: Phaethon cannot maintain the proper divine path.
+
+If the player flies too low, the earth below begins to scorch.
+If the player flies too high, the sky and world begin to freeze.
+If the player collides with obstacles or loses control, the game ends in a final cutscene where Zeus strikes Phaethon down with lightning.
+
+Why This Myth
+
+The Phaethon myth is a strong choice because it directly connects nature, myth, and environmental catastrophe, which are central themes of the course. The myth explains extreme natural conditions through narrative and emphasizes the danger of human arrogance when confronting forces larger than oneself.
+
+Project Goals
+
+The project is designed to:
+
+Adapt a classical myth into an original interactive form
+
+Show how ancient myth can explain natural phenomena
+
+Use gameplay mechanics to represent the myth’s themes
+
+Keep the project short, focused, and easy to play
+
+Gameplay Overview
+
+The game begins with a short story sequence introducing Helios, Phaethon, and the challenge of driving the sun chariot.
+
+After the introduction, the player enters the main gameplay section.
+
+Main Mechanics
+
+The player controls the chariot in a side scrolling flight sequence.
+
+Controls:
+Spacebar or mouse click to rise
+Gravity causes the chariot to fall
+
+The screen is divided into three vertical zones:
+
+Top zone
+The chariot flies too high and the world begins to freeze
+
+Middle zone
+The correct path, where the player is relatively safe
+
+Bottom zone
+The chariot flies too low and the earth begins to scorch
+
+The player must avoid obstacles such as clouds or birds while trying to stay in the safe middle zone.
+
+Failure Conditions
+
+The game ends if:
+
+The player hits an obstacle
+
+The player remains too long in the scorch zone
+
+The player remains too long in the freeze zone
+
+After failure, a short ending cutscene plays in which Zeus intervenes and strikes Phaethon down.
+
+Narrative Structure
+Opening Cutscene
+
+Brief text introduces:
+Phaethon’s desire to prove himself
+Helios’s warning
+Phaethon taking the reins
+
+Gameplay Section
+
+The player attempts to control the sun chariot but struggles to maintain balance.
+
+Ending Cutscene
+
+Zeus ends the catastrophe with a lightning strike.
+Phaethon falls from the sky.
+The game ends with a final message reflecting the myth’s tragic lesson.
+
+Visual Design
+
+The visuals will be simple but symbolic.
+
+Possible design elements:
+Sky background with changing color
+Sun chariot sprite or stylized glowing circle
+Cloud or bird obstacles
+Scorch effects near the bottom
+Frost or pale blue effects near the top
+Lightning flash during the ending
+
+The art style does not need to be complex. A minimalist design is enough as long as the symbolism is clear.
+
+Sound and Effects
+
+Optional, depending on time:
+Button click sounds
+Wing or wind effect
+Thunder sound during Zeus cutscene
+
+These are not essential and should only be added if time allows.
+
+Technical Structure
+Files
+
+index.html
+style.css
+script.js
+optional assets/ folder
+
+Programming Approach
+
+The project will use JavaScript and HTML canvas to handle:
+player movement
+gravity
+obstacle spawning
+collision detection
+altitude zone tracking
+cutscene transitions
+restart logic
+
+Scope Control
+
+To keep the project manageable, the game will remain short.
+
+Planned scope:
+one intro cutscene
+one gameplay section
+one ending cutscene
+single control mechanic
+one main obstacle type or two simple obstacle types
+
+Not included:
+multiple levels
+inventory
+combat
+complex menus
+save system
+
+Connection to Course Themes
+
+This adaptation connects directly to the course focus on myth and the natural world.
+
+The project explores:
+how myth explains environmental extremes
+how natural disasters become moral and cosmic stories
+how ancient cultures imagined the relationship between humans and larger natural forces
+how hubris leads to ecological destruction
+
+The scorch and freeze mechanics visually reinterpret the ancient explanation that the sun’s path must remain balanced for the world to survive.
+
+Critical Reflection Plan
+
+The written reflection will explain:
+
+The original myth of Phaethon and its classical source
+
+Why this myth was chosen
+
+How the gameplay mechanics represent the myth’s themes
+
+How the project engages the course theme of nature and myth
+
+What the adaptation suggests about ancient understandings of the environment and divine order
+
+Intended Experience
+
+The player should feel:
+curiosity during the opening
+tension during the flight
+increasing instability during gameplay
+inevitable tragedy in the ending
+
+The game is meant to be short but expressive, showing that Phaethon’s failure is not just personal but cosmic.
+
+Final Deliverable
+
+A short interactive browser game playable through a browser link or local files, accompanied by a 3 to 4 page critical reflection.
+
+Short version for submission proposal
+
+Project idea: A short browser game based on the myth of Phaethon. The player controls the sun chariot in a Flappy Bird style sequence, trying to stay on the correct path. Flying too low scorches the earth, while flying too high freezes the world. If the player loses control or hits obstacles, the game ends with Zeus striking Phaethon down. The project uses gameplay to reinterpret the myth as a story about nature, balance, and the danger of human arrogance.
+
+If you want, I can turn this into a more polished class proposal paragraph or a full reflection outline

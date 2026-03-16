@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phaethon's Chariot</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="resources/sun-icon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="resources/sun-icon.png">
+    <link rel="shortcut icon" href="resources/sun-icon.png">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-overlay">
+            <div id="instability-gauge">
+                <div id="instability-label">Instability</div>
+                <div id="instability-bar">
+                    <div id="instability-fill"></div>
+                </div>
+            </div>
+            <div id="game-info">
+                <div id="score">Distance: 0</div>
+            </div>
+        </div>
+
+        <canvas id="game-canvas" width="800" height="600"></canvas>
+
+        <div id="cutscene-overlay" class="hidden">
+            <div id="cutscene-content">
+                <!-- Old centered dialogue box for backwards compatibility -->
+                <div id="dialogue-box" class="hidden">
+                    <div id="speaker-name"></div>
+                    <div id="dialogue-text"></div>
+                    <div id="dialogue-continue">Press SPACE to continue • Press S to skip</div>
+                    <button id="skip-prologue">Skip</button>
+                </div>
+                <div id="epilogue-tombstone" class="hidden">
+                    <div class="tombstone-text">
+                        <p>PHAETHON, WHO DROVE HIS FATHER'S CHARIOT,</p>
+                        <p>LIES HERE. HE FAILED, YET DIED FROM GREAT ENDEAVORS.</p>
+                    </div>
+                    <button id="restart-button">Restart</button>
+                </div>
+
+                <div id="good-ending-victory" class="hidden">
+                    <div class="victory-text">
+                        <p>Hidden Ending</p>
+                        <p>Phaethon defied his fate and achieved a deed worthy of legend.</p>
+                    </div>
+                    <button id="good-ending-restart-button">Restart</button>
+                </div>
+            </div>
+
+            <!-- Bottom dialogue box inside overlay for prologue/good ending -->
+            <div id="bottom-dialogue-box" class="hidden">
+                <div id="bottom-speaker-name"></div>
+                <div id="bottom-dialogue-text"></div>
+                <div id="bottom-dialogue-continue">Press SPACE to continue • Press S to skip</div>
+                <button id="bottom-skip-button" class="hidden">Skip</button>
+            </div>
+        </div>
+
+        <!-- Independent bottom dialogue box for bad ending (no overlay background) -->
+        <div id="bad-ending-dialogue-box" class="hidden">
+            <div id="bad-ending-speaker-name"></div>
+            <div id="bad-ending-dialogue-text"></div>
+            <div id="bad-ending-dialogue-continue">Press SPACE to continue</div>
+        </div>
+
+        <div id="menu-overlay" class="hidden">
+            <h1>Phaethon's Chariot</h1>
+            <p>Drive the sun chariot through the heavens</p>
+            <button id="start-game">Start Game</button>
+            <div id="instructions">
+                <h3>How to Play:</h3>
+                <p>Press SPACE to make the chariot jump up</p>
+                <p>Stay on the green path and avoid obstacles</p>
+                <p>Don't let the instability gauge reach maximum!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/physics.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/obstacles.js"></script>
+    <script src="js/cutscenes.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
